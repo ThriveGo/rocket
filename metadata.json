@@ -1,0 +1,5 @@
+{
+  "name": "OrbitX Rocket Sim",
+  "description": "A realistic rocket launch and vertical landing simulator. Configure your vehicle, launch into the atmosphere, and watch the autonomous flight computer attempt a precision landing, with AI-powered mission commentary.",
+  "requestFramePermissions": []
+}
